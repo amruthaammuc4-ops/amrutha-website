@@ -1,0 +1,419 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f6fc;
+    color: #24344d;
+}
+
+header {
+    background: #102a56;
+    padding: 23px;
+}
+
+nav {
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 25px;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #65d6df;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px 110px;
+    background: linear-gradient(135deg, #dcecff, #ffffff);
+}
+
+.hero h1 {
+    color: #102a56;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.hero h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.hero h2 span {
+    color: #008c95;
+}
+
+.line {
+    width: 75px;
+    height: 4px;
+    background: #008c95;
+    margin: 20px auto;
+}
+
+.hero h3 {
+    color: #102a56;
+    margin: 12px;
+}
+
+.hero h4 {
+    color: #008c95;
+    margin: 10px;
+}
+
+.hero p {
+    max-width: 550px;
+    margin: 25px auto;
+    line-height: 1.6;
+}
+
+.hero h5 {
+    display: inline-block;
+    background: white;
+    color: #102a56;
+    padding: 14px 25px;
+    border-radius: 8px;
+    font-size: 17px;
+    margin: 15px;
+    box-shadow: 0 3px 10px #ccd6e5;
+}
+
+.home-buttons {
+    margin-top: 25px;
+}
+
+.home-buttons a {
+    display: inline-block;
+    background: #102a56;
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    margin: 7px;
+    border-radius: 5px;
+}
+
+.home-buttons a:hover {
+    background: #008c95;
+}
+
+footer {
+    background: #102a56;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        margin: 8px;
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 65px 15px;
+    }
+
+    .hero h1 {
+        font-size: 25px;
+    }
+}
+
+.resume-container {
+    width: 90%;
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 18px;
+    background: white;
+}
+
+.resume-container h2 {
+    color: #102a56;
+    font-size: 18px;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 4px;
+}
+
+.resume-container p,
+.resume-container li {
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 4px 0;
+}
+
+.resume-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #102a56;
+    padding-bottom: 12px;
+    gap: 10px;
+}
+
+.photo-box {
+    width: 100px;
+    height: 120px;
+    border: 1px solid #102a56;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    color: #102a56;
+}
+
+.resume-container ul {
+    padding-left: 22px;
+}
+
+.resume-container table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.resume-container th,
+.resume-container td {
+    border: 1px solid #ccc;
+    padding: 7px;
+    text-align: left;
+}
+
+.resume-container th {
+    background: #102a56;
+    color: white;
+}
+
+@media (max-width: 500px) {
+    .resume-top {
+        gap: 5px;
+    }
+
+    .photo-box {
+        width: 85px;
+        height: 105px;
+    }
+}
+
+.biodata-container {
+    width: 90%;
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 18px;
+    background: white;
+}
+
+.biodata-container h2 {
+    color: #102a56;
+    font-size: 18px;
+    margin-top: 15px;
+    margin-bottom: 8px;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+}
+
+.biodata-container table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.biodata-container td,
+.biodata-container th {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+}
+
+.biodata-container th {
+    background: #102a56;
+    color: white;
+}
+
+.biodata-container ul {
+    padding-left: 22px;
+}
+
+.biodata-container li,
+.biodata-container p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 4px 0;
+}
+
+.biodata-container {
+    width: 90%;
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 18px;
+    background: white;
+}
+
+.biodata-container h2 {
+    color: #102a56;
+    font-size: 18px;
+    margin: 12px 0;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+}
+
+.bio-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.bio-details {
+    flex: 1;
+}
+
+.bio-details p {
+    font-size: 14px;
+    margin: 9px 0;
+    line-height: 1.5;
+}
+
+.bio-photo {
+    width: 110px;
+    height: 135px;
+    border: 1px solid #102a56;
+}
+
+.bio-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.biodata-container {
+    width: 90%;
+    max-width: 750px;
+    margin: 20px auto;
+    padding: 22px;
+    background: white;
+    border-top: 4px solid #008c95;
+}
+
+.bio-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #102a56;
+    padding-bottom: 15px;
+}
+
+.bio-heading h2 {
+    color: #102a56;
+    font-size: 22px;
+}
+
+.bio-heading p {
+    color: #008c95;
+    font-size: 13px;
+    margin-top: 6px;
+}
+
+.bio-photo {
+    width: 105px;
+    height: 125px;
+    border: 2px solid #102a56;
+}
+
+.bio-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.biodata-container h3 {
+    color: #102a56;
+    font-size: 17px;
+    margin: 18px 0 10px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #cbd5e1;
+}
+
+.bio-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 9px 18px;
+}
+
+.bio-grid p {
+    font-size: 13px;
+    padding: 7px;
+    background: #f2f6fc;
+    border-left: 3px solid #008c95;
+}
+
+.bio-grid b {
+    display: block;
+    color: #102a56;
+    margin-bottom: 4px;
+}
+
+.bio-grid span {
+    color: #444;
+    overflow-wrap: anywhere;
+}
+
+.bio-declaration p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+@media (max-width: 500px) {
+    .bio-grid {
+        grid-template-columns: 1fr;
+    }
+}
+header h1 {
+    text-align: center;
+    color: white;
+    margin-bottom: 15px;
+}
+/* Common Header Design */
+header {
+    background: #102a56;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+header h1 {
+    color: white;
+    text-align: center;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+/* Common Navigation */
+nav {
+    text-align: center;
+    background: #008c95;
+    padding: 12px;
+    border-radius: 5px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 18px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffe082;
+}
